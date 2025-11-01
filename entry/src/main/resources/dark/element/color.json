@@ -1,0 +1,16 @@
+{
+  "color": [
+    {
+      "name": "background_color",
+      "value": "#121212"
+    },
+    {
+      "name": "text_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#EBEBF599"
+    }
+  ]
+}
